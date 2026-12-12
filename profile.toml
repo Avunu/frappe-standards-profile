@@ -38,7 +38,9 @@ line-length = 110
 enable = true
 build-backend = "flit"
 package-type = "module"
-package-manager = "yarn@1.22.22"
+# Empty: each app names its own manager (devEngines.packageManager for a pnpm app, packageManager
+# for a yarn app), so the fleet's yarn and pnpm apps both validate. Sync then leaves that key alone.
+package-manager = ""
 node-engine = ">=24"
 
 [python-lint]
