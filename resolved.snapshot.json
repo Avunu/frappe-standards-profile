@@ -77,7 +77,7 @@
       "enable": true,
       "build-backend": "flit",
       "package-type": "module",
-      "package-manager": "yarn@1.22.22",
+      "package-manager": "",
       "node-engine": ">=24"
     },
     "python-lint": {
