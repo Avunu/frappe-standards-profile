@@ -10,9 +10,9 @@ schema = 1
 name = "avunu"
 description = "Avunu's app standards: every gate on, Frappe-major versioning, develop + version-<major>, Marketplace publishing."
 extends = "recommended@1.0"
-# 2.2 is the first frappe-nix that knows screenshots.change-threshold, dependabot.auto-merge-policy
-# and update-branches (2.1 added ci.github-app); an older one would refuse the keys.
-requires-frappe-nix = ">=2.2,<3"
+# 2.11 is the first frappe-nix that knows the claude-code module (2.2 added screenshots.change-threshold,
+# dependabot.auto-merge-policy and update-branches; 2.1 ci.github-app); an older one would refuse the keys.
+requires-frappe-nix = ">=2.11,<3"
 
 [org]
 publisher = "Avunu LLC"
@@ -239,6 +239,14 @@ track-overrides = false
 
 [docs-site]
 enable = false                              # the documentation is built by Avunu/site-docs, not from a docs-site/ in each app
+
+# Claude Code's PreToolUse hook (frappe-nix >= 2.11, docs/app-standards/managed-files.md "Claude
+# Code"): before a `git commit` in a Claude Code session, the app's prek hooks run over the files
+# the commit could include, and a failure blocks the commit, so a fresh clone that never ran
+# `prek install` can't commit what CI's lint job would refuse.
+[claude-code]
+enable = true
+timeout = 600
 
 [[retire]]                                  # the fleet's old workflows whose jobs moved to ci.yml (§2.4.1)
 paths = [".github/workflows/check.yml", ".github/workflows/version-branch-guard.yml"]
