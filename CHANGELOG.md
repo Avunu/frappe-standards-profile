@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.3.0](https://github.com/Avunu/frappe-standards-profile/compare/v1.2.1...v1.3.0) (2026-12-18)
+
+
+### Features
+
+* leave packageManager to each app ([#34](https://github.com/Avunu/frappe-standards-profile/issues/34)) ([c95cf8d](https://github.com/Avunu/frappe-standards-profile/commit/c95cf8d4e571675a47648fbeffb2cc8fd1c9a123))
+* requires-frappe-nix as a floor only, so frappe-nix 3 runs this profile ([#39](https://github.com/Avunu/frappe-standards-profile/issues/39)) ([b5eef79](https://github.com/Avunu/frappe-standards-profile/commit/b5eef7971f90eedc9254f2c36893f062b7ab11d7))
+* **workflow-lint:** name the reusable workflows that may pin a release tag ([#29](https://github.com/Avunu/frappe-standards-profile/issues/29)) ([7c38232](https://github.com/Avunu/frappe-standards-profile/commit/7c38232cd0a1818473400b02bac731ade9df9f79))
+
 ## [1.2.1](https://github.com/Avunu/frappe-standards-profile/compare/v1.2.0...v1.2.1) (2026-11-17)
 
 
