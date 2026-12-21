@@ -12,9 +12,11 @@ description = "Avunu's app standards: every gate on, Frappe-major versioning, de
 extends = "recommended@1.0"
 # 2.2 is the first frappe-nix that knows screenshots.change-threshold, dependabot.auto-merge-policy
 # and update-branches (2.1 added ci.github-app); an older one would refuse the keys.
+# 2.10 is the first that knows workflow-lint.release-tag-workflows; 2.9 and older refuse it
+# ("unknown key"), so the floor is 2.10.
 # A floor only: frappe-nix follows one rolling channel, so its next major does not
 # need a profile release to run with this profile.
-requires-frappe-nix = ">=2.2"
+requires-frappe-nix = ">=2.10"
 
 [org]
 publisher = "Avunu LLC"
