@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.1](https://github.com/Avunu/frappe-standards-profile/compare/v1.3.0...v1.3.1) (2026-12-21)
+
+
+### Bug Fixes
+
+* **workflow-lint:** raise the requires-frappe-nix floor to 2.10 ([#40](https://github.com/Avunu/frappe-standards-profile/issues/40)) ([822f318](https://github.com/Avunu/frappe-standards-profile/commit/822f318b481f58bfeeec4fa110fdf6d61d433893))
+
 ## [1.3.0](https://github.com/Avunu/frappe-standards-profile/compare/v1.2.1...v1.3.0) (2026-12-18)
 
 
