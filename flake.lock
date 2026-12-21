@@ -59,11 +59,11 @@
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1794419745,
-        "narHash": "sha256-mGdiUY24F3Owpfn5wa3VkXomrQCNnI9kDy7rXJiFgm8=",
+        "lastModified": 1794919186,
+        "narHash": "sha256-28wJt3wsO/UqPMKI3plQtQF4TkBFTbRgxF2Vkj22a6M=",
         "owner": "cachix",
         "repo": "devenv",
-        "rev": "215e857bd3403963855a4ff718822be0949a41e6",
+        "rev": "8efcb88c3fc5d110b0f1c499e01156cab23011d1",
         "type": "github"
       },
       "original": {
@@ -176,17 +176,17 @@
         "uv2nix": "uv2nix"
       },
       "locked": {
-        "lastModified": 1795568594,
-        "narHash": "sha256-Ads6PbcOaU+k6iP9QaKe8ULtYvu0i9kPjmK7i9izCzM=",
+        "lastModified": 1795730436,
+        "narHash": "sha256-8diYHiMdacRdHOjLXb2T1jgTf7zqXblBmm5hhZZHgxk=",
         "owner": "Avunu",
         "repo": "frappe-nix",
-        "rev": "635c3940eb893467dd9ae5e79464b6b177458742",
+        "rev": "36694404ea8306c0966aeddc7bb838d420ef8008",
         "type": "github"
       },
       "original": {
         "owner": "Avunu",
+        "ref": "v2.10.0",
         "repo": "frappe-nix",
-        "rev": "635c3940eb893467dd9ae5e79464b6b177458742",
         "type": "github"
       }
     },
@@ -483,11 +483,11 @@
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1796541329,
-        "narHash": "sha256-MUOpxIfAgUwK21CCfOOVW5fUuVQZp0NF0aIqd5iCPYA=",
+        "lastModified": 1794890597,
+        "narHash": "sha256-lME2lHoDHAaSHP3/okgiVoJ0icVEvsQH8LeU3We7tcc=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
+        "rev": "04906337b6d53e8bb0eaf0470ae9f070a4d4eb55",
         "type": "github"
       },
       "original": {
@@ -500,11 +500,11 @@
     "pilot": {
       "flake": false,
       "locked": {
-        "lastModified": 1794234915,
-        "narHash": "sha256-jLuGf9eULpp3XKkzwBy6jmcyNCUlaI8gj+JdTHUzB7Q=",
+        "lastModified": 1795037598,
+        "narHash": "sha256-vDnCFH1qGXnG24zf0/6sUb9d77K+glVO0woTG6mdzIU=",
         "owner": "frappe",
         "repo": "pilot",
-        "rev": "e5fb633820d0c3b5e00cd242da51067158ca5d41",
+        "rev": "b20ef4362bd23833015b8e141b00ae518e3fcbce",
         "type": "github"
       },
       "original": {
