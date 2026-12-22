@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.0](https://github.com/Avunu/frappe-standards-profile/compare/v1.3.1...v1.4.0) (2026-12-22)
+
+
+### Features
+
+* **release:** ship from a single release branch ([#42](https://github.com/Avunu/frappe-standards-profile/issues/42)) ([473e6a0](https://github.com/Avunu/frappe-standards-profile/commit/473e6a0b4ae4c4d50c1555d65ba747526afcfa17))
+
 ## [1.3.1](https://github.com/Avunu/frappe-standards-profile/compare/v1.3.0...v1.3.1) (2026-12-21)
 
 
