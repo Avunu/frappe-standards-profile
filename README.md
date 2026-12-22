@@ -34,7 +34,7 @@ In the app's `pyproject.toml`:
 ```toml
 [tool.frappe-nix]
 schema = 1
-profile = "github:Avunu/frappe-standards-profile/v1"
+profile = "github:Avunu/frappe-standards-profile/release"
 frappe-major = 16
 siblings = ["erpnext"]
 ```
@@ -56,17 +56,23 @@ nix flake update standards-profile && nix run --no-pure-eval .#frappe-init -- --
 
 or, for the whole fleet, `frappe-nix repo rollout --profile-to latest --all --fleet fleet.json`.
 
+**From `/v1`.** That branch no longer moves: it stays at 1.3.1, so `latest` finds nothing new
+there. Move an app once with `--profile-to github:Avunu/frappe-standards-profile/release`.
+
 ## Releases
 
 Releases are cut by release-please from conventional commits on `main`: tags `vX.Y.Z`, and a
-moving branch `v1` that the release workflow fast-forwards to each new tag. Apps lock `v1`,
-so it only ever points at a release.
+single moving branch, `release`, that the release workflow fast-forwards to each new tag,
+whatever its major. Apps name `release`, so it only ever points at a release. What keeps an app
+off a release it is not ready for is its `flake.lock`, which moves only in a reviewed PR, not
+the branch name.
 
 Versioning follows frappe-nix's rules for org profiles:
 
 - **MAJOR**: a change that makes `frappe-nix profile validate` or an app's
   `frappe-init --check` fail without an app edit (a module turned on that needs app
-  configuration, a stricter value). Apps move by editing `/v1` to `/v2`.
+  configuration, a stricter value). It ships on `release` like any other; the app's rollout PR
+  carries the edit.
 - **MINOR**: modules turned on or parameters changed that `--sync` applies by itself.
 - **PATCH**: organisation value fixes (a URL, an e-mail address).
 
@@ -93,8 +99,8 @@ refuses a profile whose range excludes the running frappe-nix.
 
 - **Repository settings and rulesets:** once frappe-nix's `repo apply` exists, an admin runs
   `frappe-nix repo apply --policy-dir repo-policy --repo Avunu/frappe-standards-profile`.
-  That requires a PR and the `validate` check on `main`, lets only GitHub Actions move `v*`
-  branches, and protects `v*` tags. Until then, the release workflow needs the setting
+  That requires a PR and the `validate` check on `main`, lets only GitHub Actions move
+  `release`, and protects `v*` tags. Until then, the release workflow needs the setting
   "Allow GitHub Actions to create and approve pull requests" (Settings → Actions → General).
 - **Fleet audit:** the nightly scorecard across the fleet will run from this repository
   through frappe-nix's reusable `fleet-audit.yml`, once frappe-nix ships it, with a read-only

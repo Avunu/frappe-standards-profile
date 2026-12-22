@@ -1,6 +1,6 @@
 # Avunu's app-standards profile for frappe-nix (https://github.com/Avunu/frappe-nix).
 #
-# Apps select it with `profile = "github:Avunu/frappe-standards-profile/v1"` in their
+# Apps select it with `profile = "github:Avunu/frappe-standards-profile/release"` in their
 # [tool.frappe-nix] table. The format is frappe-nix's profile schema 1; section numbers
 # below (§…) refer to frappe-nix's docs/app-standards/spec.md. Every value the fleet relies
 # on is set explicitly, so a frappe-nix release that changes `recommended` can't move an

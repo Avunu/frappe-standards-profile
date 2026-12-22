@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "profile": "github:Avunu/frappe-standards-profile/v1",
+  "profile": "github:Avunu/frappe-standards-profile/release",
   "apps": [
     {
       "repo": "Avunu/automated_subscriptions",

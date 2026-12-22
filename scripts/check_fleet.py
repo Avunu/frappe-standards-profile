@@ -2,7 +2,7 @@
 
 The format is frappe-nix's fleet schema 1 (docs/app-standards/spec.md §4.9). This checks
 what frappe-nix can't know about our fleet: the shape of every entry, no repository or app
-listed twice, the top-level profile is this repository's v1 branch, and every replace
+listed twice, the top-level profile is this repository's release branch, and every replace
 entry matches a [[replace-apps]] pair in profile.toml (and the reverse), so
 frappe-rename-app refuses the same pairs whether it reads the fleet or the profile.
 
@@ -14,7 +14,7 @@ import re
 import sys
 import tomllib
 
-PROFILE = "github:Avunu/frappe-standards-profile/v1"
+PROFILE = "github:Avunu/frappe-standards-profile/release"
 REPO = re.compile(r"^[A-Za-z0-9-]+/[A-Za-z0-9._-]+$")
 APP = re.compile(r"^[a-z][a-z0-9_]*$")
 KEYS = {

@@ -79,8 +79,8 @@ echo "== profile validate"
 echo "== resolved configuration of the fixture app"
 cp -r "$fixture" "$work/app"
 chmod -R u+w "$work/app"
-sed -i 's#^profile = .*$#profile = "github:Avunu/frappe-standards-profile/v1"#' "$work/app/pyproject.toml"
-grep -qx 'profile = "github:Avunu/frappe-standards-profile/v1"' "$work/app/pyproject.toml" || {
+sed -i 's#^profile = .*$#profile = "github:Avunu/frappe-standards-profile/release"#' "$work/app/pyproject.toml"
+grep -qx 'profile = "github:Avunu/frappe-standards-profile/release"' "$work/app/pyproject.toml" || {
   echo "error: the fixture's pyproject.toml has no profile line to point at this profile" >&2
   exit 2
 }
