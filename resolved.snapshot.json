@@ -1,7 +1,7 @@
 {
   "profile": {
     "name": "avunu",
-    "source": "github:Avunu/frappe-standards-profile/v1",
+    "source": "github:Avunu/frappe-standards-profile/release",
     "rev": ""
   },
   "modules": {
@@ -364,7 +364,7 @@
         "to": "data_steward"
       }
     ],
-    "profile": "github:Avunu/frappe-standards-profile/v1",
+    "profile": "github:Avunu/frappe-standards-profile/release",
     "frappe-major": 16,
     "siblings": [],
     "untested": [
