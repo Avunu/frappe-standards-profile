@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.5.0](https://github.com/Avunu/frappe-standards-profile/compare/v1.4.0...v1.5.0) (2026-12-26)
+
+
+### Features
+
+* let the Avunu CI App alone move the release branches ([#47](https://github.com/Avunu/frappe-standards-profile/issues/47)) ([8a48391](https://github.com/Avunu/frappe-standards-profile/commit/8a48391804973ea77e34a051c77858be74c84ec4))
+
 ## [1.4.0](https://github.com/Avunu/frappe-standards-profile/compare/v1.3.1...v1.4.0) (2026-12-22)
 
 
