@@ -9,14 +9,15 @@
 schema = 1
 name = "avunu"
 description = "Avunu's app standards: every gate on, Frappe-major versioning, develop + version-<major>, Marketplace publishing."
-extends = "recommended@1.0"
+extends = "recommended"
 # 2.2 is the first frappe-nix that knows screenshots.change-threshold, dependabot.auto-merge-policy
 # and update-branches (2.1 added ci.github-app); an older one would refuse the keys.
 # 2.10 is the first that knows workflow-lint.release-tag-workflows; 2.9 and older refuse it
-# ("unknown key"), so the floor is 2.10.
+# ("unknown key").
+# 3.3 is the first that accepts a GitHub App as repo-policy.release-bypass, so the floor is 3.3.
 # A floor only: frappe-nix follows one rolling channel, so its next major does not
 # need a profile release to run with this profile.
-requires-frappe-nix = ">=2.10"
+requires-frappe-nix = ">=3.3"
 
 [org]
 publisher = "Avunu LLC"
@@ -204,7 +205,9 @@ enable = true
 required-approvals = 0
 require-code-owner-review = false
 required-checks = "gates"
-release-bypass = "github-actions"
+# The Avunu CI App alone moves version-<major>: app-release.yml uses its token (ci.github-app), and
+# GitHub refuses its own Actions as a ruleset's bypass actor. This is the App's numeric id.
+release-bypass = "integration:5543811"
 secret-scanning = true
 merge-methods = ["squash"]
 require-thread-resolution = true

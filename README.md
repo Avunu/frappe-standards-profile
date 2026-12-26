@@ -99,7 +99,7 @@ refuses a profile whose range excludes the running frappe-nix.
 
 - **Repository settings and rulesets:** once frappe-nix's `repo apply` exists, an admin runs
   `frappe-nix repo apply --policy-dir repo-policy --repo Avunu/frappe-standards-profile`.
-  That requires a PR and the `validate` check on `main`, lets only GitHub Actions move
+  That requires a PR and the `validate` check on `main`, lets only the Avunu CI App move
   `release`, and protects `v*` tags. Until then, the release workflow needs the setting
   "Allow GitHub Actions to create and approve pull requests" (Settings → Actions → General).
 - **Fleet audit:** the nightly scorecard across the fleet will run from this repository

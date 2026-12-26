@@ -33,7 +33,9 @@
     "screenshots": true,
     "demo": true,
     "test-utils": true,
-    "docs-site": false
+    "docs-site": false,
+    "claude-code": false,
+    "ports": false
   },
   "config": {
     "org": {
@@ -59,13 +61,19 @@
     },
     "dev-shell": {
       "enable": true,
+      "extra-substituters": [
+        "https://cache.avunu.io/frappe-nix",
+        "https://cache.avunu.io/nix-devops"
+      ],
+      "extra-trusted-public-keys": [
+        "frappe-nix-1:WikM9ST0YCWnD13Ex8hnYe0Y8xJbhVmiZ/qfqezZad4=",
+        "nix-devops-1:yB/UIHsKLQXLTkDUo+pIbsDj1R9gpKsjqVpR7ZHu1gE="
+      ],
       "systems": [
         "x86_64-linux",
         "aarch64-linux",
         "aarch64-darwin"
       ],
-      "extra-substituters": [],
-      "extra-trusted-public-keys": [],
       "frappe-nix-url": ""
     },
     "editorconfig": {
@@ -280,7 +288,7 @@
       "required-approvals": 0,
       "require-code-owner-review": false,
       "required-checks": "gates",
-      "release-bypass": "github-actions",
+      "release-bypass": "integration:5543811",
       "secret-scanning": true,
       "merge-methods": [
         "squash"
@@ -376,6 +384,25 @@
     "schema": 1,
     "extra-files": [],
     "known-apps": {},
+    "claude-code": {
+      "enable": false,
+      "timeout": 600
+    },
+    "ports": {
+      "enable": false,
+      "to": [],
+      "types": [
+        "feat",
+        "fix",
+        "perf",
+        "refactor",
+        "revert",
+        "docs",
+        "test"
+      ],
+      "breaking": true,
+      "auto-merge": true
+    },
     "retire-keep": [],
     "nightly-suites": [],
     "generated": [],
