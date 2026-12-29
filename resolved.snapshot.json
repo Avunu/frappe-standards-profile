@@ -187,6 +187,7 @@
       "enable": true,
       "release-tag-workflows": [
         "Avunu/site-docs/.github/workflows/check-docs.yml",
+        "Avunu/frappe-nix/.github/workflows/app-autofix.yml",
         "Avunu/frappe-nix/.github/workflows/app-deps.yml",
         "Avunu/frappe-nix/.github/workflows/app-lint.yml",
         "Avunu/frappe-nix/.github/workflows/app-marketplace.yml",
@@ -274,6 +275,7 @@
         "deps-relock": "0 8 * * 1",
         "nightly": "0 7 * * *"
       },
+      "autofix": true,
       "runs-on": [
         "self-hosted",
         "nixos"
@@ -403,6 +405,7 @@
       "breaking": true,
       "auto-merge": true
     },
+    "kind": "app",
     "retire-keep": [],
     "nightly-suites": [],
     "generated": [],

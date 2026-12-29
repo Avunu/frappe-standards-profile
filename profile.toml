@@ -17,7 +17,8 @@ extends = "recommended"
 # 3.3 is the first that accepts a GitHub App as repo-policy.release-bypass, so the floor is 3.3.
 # A floor only: frappe-nix follows one rolling channel, so its next major does not
 # need a profile release to run with this profile.
-requires-frappe-nix = ">=3.3"
+# 3.6 is the first that knows ci.autofix.
+requires-frappe-nix = ">=3.6"
 
 [org]
 publisher = "Avunu LLC"
@@ -114,6 +115,7 @@ enable = true
 # tag only for these. The list is Avunu's, so it lives in the profile, not in frappe-nix's built-ins.
 release-tag-workflows = [
   "Avunu/site-docs/.github/workflows/check-docs.yml",
+  "Avunu/frappe-nix/.github/workflows/app-autofix.yml",
   "Avunu/frappe-nix/.github/workflows/app-deps.yml",
   "Avunu/frappe-nix/.github/workflows/app-lint.yml",
   "Avunu/frappe-nix/.github/workflows/app-marketplace.yml",
@@ -177,6 +179,9 @@ gitsubmodule = true
 [ci]
 enable = true
 nightly = true
+# The prek hooks' fixes are pushed to the pull request's branch, so a clone without
+# `prek install` still passes `ci / lint` (frappe-nix docs/app-standards/ci.md, "Autofix").
+autofix = true
 # The self-hosted runner builds the fleet's apps side by side, and a busy host can take
 # well over the usual 5-40 minutes; 75 cancelled clean builds after a frappe-nix release.
 test-timeout-minutes = 120
