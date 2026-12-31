@@ -283,8 +283,7 @@
       "github-app": {
         "app-id": "AVUNU_CI_APP_ID",
         "private-key": "AVUNU_CI_PRIVATE_KEY"
-      },
-      "autofix": false
+      }
     },
     "repo-policy": {
       "enable": true,
