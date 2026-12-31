@@ -40,7 +40,7 @@
   "config": {
     "org": {
       "publisher": "Avunu LLC",
-      "email": "mail@avu.nu",
+      "email": "mail@avunu.net",
       "copyright-holder": "Avunu LLC",
       "license": "MIT",
       "github-owner": "Avunu",
@@ -283,7 +283,8 @@
       "github-app": {
         "app-id": "AVUNU_CI_APP_ID",
         "private-key": "AVUNU_CI_PRIVATE_KEY"
-      }
+      },
+      "autofix": false
     },
     "repo-policy": {
       "enable": true,
