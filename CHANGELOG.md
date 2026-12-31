@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.6.0](https://github.com/Avunu/frappe-standards-profile/compare/v1.5.0...v1.6.0) (2026-12-31)
+
+
+### Features
+
+* push the pre-commit hooks' fixes to pull requests (ci.autofix) ([#49](https://github.com/Avunu/frappe-standards-profile/issues/49)) ([9c0728a](https://github.com/Avunu/frappe-standards-profile/commit/9c0728ab998e607cc85181501ba0effb8ce938f4))
+
 ## [1.5.0](https://github.com/Avunu/frappe-standards-profile/compare/v1.4.0...v1.5.0) (2026-12-26)
 
 
